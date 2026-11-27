@@ -4,6 +4,7 @@ import logoImg from "@/assets/VIDO-logo.png";
 import heroImg from "@/assets/hero-community.jpg";
 import gambilaImg from "@/assets/VUDO-members-at-gambila.jpeg";
 import { GraphicPanel } from "@/components/graphic-panel";
+import { Navbar } from "@/components/navbar";
 import yifruImg from "@/assets/Board&Chief-Executive-profile/Professor Yifru Berhan Mitke.jpg";
 import abatiyeImg from "@/assets/Board&Chief-Executive-profile/Mr. Abatiye Hailemariyam.jpeg";
 import tadesseImg from "@/assets/Board&Chief-Executive-profile/Mr. Tadesse Atlabachew Abegaz.jpeg";
@@ -179,73 +180,7 @@ function Index() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* TOP BAR */}
-      <div className="bg-primary text-primary-foreground text-xs">
-        <div className="container-editorial flex items-center justify-between py-2">
-          <div className="flex items-center gap-4 opacity-90">
-            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Africa Building, Jemmo Michael, Addis Ababa</span>
-            <span className="opacity-40 hidden sm:inline">|</span>
-            <span className="hidden sm:inline">ACSO Reg. No. 8042</span>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1"><Phone className="w-3.5 h-3.5" /> +251 937 594 444</span>
-            <span className="opacity-40">|</span>
-            <Link to="/contact" className="hover:opacity-100">Contact</Link>
-          </div>
-        </div>
-      </div>
-
-      {/* MAIN NAV */}
-      <header className="bg-primary text-primary-foreground border-t border-white/10 sticky top-0 z-50 backdrop-blur bg-primary/95">
-        <div className="container-editorial flex items-center justify-between py-3">
-          <Link to="/" className="flex items-center gap-3">
-            <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
-            <div className="leading-tight">
-              <div className="font-display text-lg">VIDO</div>
-              <div className="text-[10px] uppercase tracking-widest opacity-80">Vital Vision Integrated Development</div>
-            </div>
-          </Link>
-          <nav className="hidden lg:flex items-center gap-7 text-sm">
-            <Link to="/" className="text-gold font-semibold">Home</Link>
-            <Link to="/about" className="hover:text-gold">About Us</Link>
-            <Link to="/programs" className="hover:text-gold">Thematic Focus</Link>
-            <Link to="/governance" className="hover:text-gold">Governance</Link>
-            <Link to="/board" className="hover:text-gold">Board & CEO</Link>
-            <Link to="/news" className="hover:text-gold">News & Events</Link>
-            <Link to="/diaspora" className="hover:text-gold">Diaspora</Link>
-            <Link to="/contact" className="hover:text-gold">Contact</Link>
-          </nav>
-          <div className="flex items-center gap-3">
-            <Link to="/contact" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Partner With Us <ArrowRight className="w-4 h-4" />
-            </Link>
-            <button
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden text-primary-foreground p-1 hover:text-gold transition"
-              aria-label="Toggle navigation menu"
-            >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
-          </div>
-        </div>
-
-        {/* Mobile Navigation Dropdown */}
-        {mobileMenuOpen && (
-          <div className="lg:hidden bg-primary border-t border-white/10 px-4 py-4 space-y-3 text-sm">
-            <Link to="/" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 text-gold font-semibold">Home</Link>
-            <Link to="/about" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">About Us</Link>
-            <Link to="/programs" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">Thematic Focus</Link>
-            <Link to="/governance" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">Governance</Link>
-            <Link to="/board" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">Board & CEO</Link>
-            <Link to="/news" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">News & Events</Link>
-            <Link to="/diaspora" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">Diaspora</Link>
-            <Link to="/contact" onClick={() => setMobileMenuOpen(false)} className="block py-1.5 hover:text-gold">Contact</Link>
-            <Link to="/contact" onClick={() => setMobileMenuOpen(false)} className="block mt-2 bg-gold text-gold-foreground text-center py-2 font-semibold rounded-sm">
-              Partner With Us
-            </Link>
-          </div>
-        )}
-      </header>
+      <Navbar />
 
       {/* HERO */}
       <section ref={heroRef} className="relative">

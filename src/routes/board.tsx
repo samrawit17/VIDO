@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Heart, ArrowRight, Building2, Quote, Phone, Mail, Globe } from "lucide-react";
 import { GraphicPanel } from "@/components/graphic-panel";
+import { Navbar } from "@/components/navbar";
 import logoImg from "@/assets/VIDO-logo.png";
 import yifruImg from "@/assets/Board&Chief-Executive-profile/Professor Yifru Berhan Mitke.jpg";
 import abatiyeImg from "@/assets/Board&Chief-Executive-profile/Mr. Abatiye Hailemariyam.jpeg";
@@ -79,47 +80,7 @@ const boardPhotos: Record<string, string> = {
 function Board() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* TOP BAR */}
-      <div className="bg-primary text-primary-foreground text-xs">
-        <div className="container-editorial flex items-center justify-between py-2">
-          <div className="flex items-center gap-4 opacity-90">
-            <Link to="/" className="hover:opacity-100">&larr; Home</Link>
-            <span className="opacity-40">|</span>
-            <Link to="/contact" className="hover:opacity-100">Contact</Link>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Africa Building, Jemmo Michael, Addis Ababa</span>
-          </div>
-        </div>
-      </div>
-
-      {/* MAIN NAV */}
-      <header className="bg-primary text-primary-foreground border-t border-white/10 sticky top-0 z-40 backdrop-blur bg-primary/95">
-        <div className="container-editorial flex items-center justify-between py-3">
-          <Link to="/" className="flex items-center gap-3">
-            <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
-            <div className="leading-tight">
-              <div className="font-display text-lg">VIDO</div>
-              <div className="text-[10px] uppercase tracking-widest opacity-80">Vital Vision Integrated Development</div>
-            </div>
-          </Link>
-          <nav className="hidden lg:flex items-center gap-7 text-sm">
-            <Link to="/" className="hover:text-gold">Home</Link>
-            <Link to="/about" className="hover:text-gold">About Us</Link>
-            <Link to="/programs" className="hover:text-gold">Thematic Focus</Link>
-            <Link to="/governance" className="hover:text-gold">Governance</Link>
-            <Link to="/board" className="text-gold font-semibold">Board & CEO</Link>
-            <Link to="/news" className="hover:text-gold">News & Events</Link>
-            <Link to="/diaspora" className="hover:text-gold">Diaspora</Link>
-            <Link to="/contact" className="hover:text-gold">Contact</Link>
-          </nav>
-          <div className="flex items-center gap-3">
-            <Link to="/contact" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Partner With Us <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       {/* HERO */}
       <section className="relative">

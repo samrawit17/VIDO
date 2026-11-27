@@ -5,13 +5,13 @@ import {
   Mail, Linkedin, Globe, CheckCircle2,
 } from "lucide-react";
 import logoImg from "@/assets/VIDO-logo.png";
+import { Navbar } from "@/components/navbar";
 import betreImg from "@/assets/Directorates/BetrePic.jpeg";
 import tadesseBelayImg from "@/assets/Directorates/Tadesse Belay.jpeg";
 import selamAyenewImg from "@/assets/Directorates/Selamawit Ayenew.jpg";
 import amareMekonenImg from "@/assets/Directorates/Amare Mekonen.jpeg";
 import tegegneAkliluImg from "@/assets/Directorates/Tegegne Aklilu.jpeg";
 import samueleImg from "@/assets/Directorates/DrSamuele Mengistu Urge.jpeg";
-import awekeImg from "@/assets/Directorates/Dr Aweke Moges.jpeg";
 import mandefroImg from "@/assets/Directorates/Mr. Mandefro Haile.jpeg";
 
 export const Route = createFileRoute("/governance")({
@@ -119,18 +119,6 @@ const supportDirectorates = [
     ],
   },
   {
-    name: "Partnership & Resource Mobilization Directorate",
-    director: "Dr. Aweke Moges",
-    role: "Director",
-    category: "Support Directorate",
-    photo: awekeImg,
-    focus: [
-      "Fostering strategic alliances with UN agencies, bilateral donors, and INGOs",
-      "Mobilizing diversified capital, grant proposals, and philanthropic partnerships",
-      "Facilitating public-private collaborations and donor compliance alignment",
-    ],
-  },
-  {
     name: "Monitoring & Evaluation Directorate",
     director: "Tegegne Akililu",
     role: "Director",
@@ -210,47 +198,7 @@ function Governance() {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* TOP BAR */}
-      <div className="bg-primary text-primary-foreground text-xs">
-        <div className="container-editorial flex items-center justify-between py-2">
-          <div className="flex items-center gap-4 opacity-90">
-            <Link to="/" className="hover:opacity-100">&larr; Home</Link>
-            <span className="opacity-40">|</span>
-            <Link to="/contact" className="hover:opacity-100">Contact</Link>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Africa Building, Jemmo Michael, Addis Ababa</span>
-          </div>
-        </div>
-      </div>
-
-      {/* MAIN NAV */}
-      <header className="bg-primary text-primary-foreground border-t border-white/10 sticky top-0 z-40 backdrop-blur bg-primary/95">
-        <div className="container-editorial flex items-center justify-between py-3">
-          <Link to="/" className="flex items-center gap-3">
-            <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
-            <div className="leading-tight">
-              <div className="font-display text-lg">VIDO</div>
-              <div className="text-[10px] uppercase tracking-widest opacity-80">Vital Vision Integrated Development</div>
-            </div>
-          </Link>
-          <nav className="hidden lg:flex items-center gap-7 text-sm">
-            <Link to="/" className="hover:text-gold">Home</Link>
-            <Link to="/about" className="hover:text-gold">About Us</Link>
-            <Link to="/programs" className="hover:text-gold">Thematic Focus</Link>
-            <Link to="/governance" className="text-gold font-semibold">Governance</Link>
-            <Link to="/board" className="hover:text-gold">Board & CEO</Link>
-            <Link to="/news" className="hover:text-gold">News & Events</Link>
-            <Link to="/diaspora" className="hover:text-gold">Diaspora</Link>
-            <Link to="/contact" className="hover:text-gold">Contact</Link>
-          </nav>
-          <div className="flex items-center gap-3">
-            <Link to="/contact" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Partner With Us <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       {/* HERO */}
       <section className="bg-primary text-primary-foreground py-20 md:py-24">

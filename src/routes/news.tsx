@@ -4,6 +4,7 @@ import logoImg from "@/assets/VIDO-logo.png";
 import afroDigitalLogo from "@/assets/afro digital logo.png";
 import { GraphicPanel } from "@/components/graphic-panel";
 import gambilaImg from "@/assets/VUDO-members-at-gambila.jpeg";
+import { Navbar } from "@/components/navbar";
 
 export const Route = createFileRoute("/news")({
   component: News,
@@ -12,47 +13,7 @@ export const Route = createFileRoute("/news")({
 function News() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      {/* TOP BAR */}
-      <div className="bg-primary text-primary-foreground text-xs">
-        <div className="container-editorial flex items-center justify-between py-2">
-          <div className="flex items-center gap-4 opacity-90">
-            <Link to="/" className="hover:opacity-100">&larr; Home</Link>
-            <span className="opacity-40">|</span>
-            <a href="#contact" className="hover:opacity-100">Contact</a>
-          </div>
-          <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Ethiopia</span>
-          </div>
-        </div>
-      </div>
-
-      {/* MAIN NAV */}
-      <header className="bg-primary text-primary-foreground border-t border-white/10">
-        <div className="container-editorial flex items-center justify-between py-3">
-          <Link to="/" className="flex items-center gap-3">
-            <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
-            <div className="leading-tight">
-              <div className="font-display text-lg">VIDO</div>
-              <div className="text-[10px] uppercase tracking-widest opacity-80">Vital Vision Integrated Development</div>
-            </div>
-          </Link>
-          <nav className="hidden lg:flex items-center gap-7 text-sm">
-            <Link to="/" className="hover:text-gold">Home</Link>
-            <Link to="/about" className="hover:text-gold">About Us</Link>
-            <Link to="/programs" className="hover:text-gold">Thematic Focus</Link>
-            <Link to="/governance" className="hover:text-gold">Governance</Link>
-            <Link to="/board" className="hover:text-gold">Board & CEO</Link>
-            <Link to="/news" className="text-gold font-semibold">News & Events</Link>
-            <Link to="/diaspora" className="hover:text-gold">Diaspora</Link>
-            <Link to="/" hash="contact" className="hover:text-gold">Contact</Link>
-          </nav>
-          <div className="flex items-center gap-3">
-            <Link to="/" hash="donate" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Donate <Heart className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       {/* HERO */}
       <section className="relative">
