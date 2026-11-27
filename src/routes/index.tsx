@@ -6,12 +6,12 @@ import gambilaImg from "@/assets/VUDO-members-at-gambila.jpeg";
 import { GraphicPanel } from "@/components/graphic-panel";
 import { Navbar } from "@/components/navbar";
 import yifruImg from "@/assets/Board&Chief-Executive-profile/Professor Yifru Berhan Mitke.jpg";
+import abatiyeImg from "@/assets/Board&Chief-Executive-profile/Mr. Abatiye Hailemariyam.jpeg";
 import tadesseImg from "@/assets/Board&Chief-Executive-profile/Mr. Tadesse Atlabachew Abegaz.jpeg";
 import danielImg from "@/assets/Board&Chief-Executive-profile/Dr. Daniel Hailemichael Burssa.jpg";
 import zelalemImg from "@/assets/Board&Chief-Executive-profile/Dr. Zelalem Mulatu Demme.jpg";
 import yohannesImg from "@/assets/Board&Chief-Executive-profile/Mr. Yohannes Mitiku Diro.jpg";
 import hakimImg from "@/assets/Board&Chief-Executive-profile/Hakim Abebech Shiferaw.jpg";
-import abasImg from "@/assets/Board&Chief-Executive-profile/Dr. Abas Hassen Yesuf.jpg";
 import merawiImg from "@/assets/Board&Chief-Executive-profile/Dr Merawi Goshu.jpg";
 import {
   Search, Globe, Menu, Play, ChevronRight, ChevronLeft, MapPin,
@@ -31,6 +31,11 @@ const board = [
     bio: "Professor of Obstetrics and Gynecology, consultant and researcher at St. Paul’s Hospital Millennium Medical College, Addis Ababa, and Scientific Advisor to the HaSET maternal and child health research program. Minister of Health of Ethiopia (2016–2018) and College Head, with Vice President rank, at Addis Ababa University and Hawassa University. Over 29 years of clinical, teaching and executive experience; co-author of more than 86 peer-reviewed publications on maternal and neonatal health.",
   },
   {
+    name: "Mr. Abatye Hailemariam Gebresilase",
+    role: "Deputy Chairperson",
+    bio: "Public health and development executive with over 21 years of leadership in health systems strengthening, governance, public-private partnerships and sustainable health financing in Ethiopia. Former senior roles in international and national organizations, including Marie Stopes International. On the Board he leads strategic direction, institutional governance, partnerships and resource mobilization.",
+  },
+  {
     name: "Tadesse Atlabachew Abegaz (PhD Candidate)",
     role: "Executive Director & Board Secretary",
     bio: "Over two decades in health systems, policy and governance. Former Senior Special Advisor to the Minister of Health; Director General, Addis Ababa Food and Medicine Authority; Deputy Head, Addis Ababa City Health Bureau; General Director, Addis Ababa HIV/AIDS Prevention and Control Office; and Mayor of Gundo Meskel Town. Has served on more than 12 boards, led national digital health reforms and managed partnerships with WHO, USAID and the Global Fund. M.Sc. in Healthcare Management; PhD research fellow, UNISA.",
@@ -39,11 +44,6 @@ const board = [
     name: "Dr. Zelalem Mulatu Demme",
     role: "Board Member",
     bio: "Head of the Addis Ababa City Administration Education Bureau and member of the City Council, overseeing the city’s public, private and international schools. Led the city’s School Feeding Program, winner of the Milan Urban Food Policy Pact Award, along with curriculum modernization and early childhood development reforms. PhD in Political Science and International Relations, Addis Ababa University.",
-  },
-  {
-    name: "Dr. Abas Hassen Yesuf",
-    role: "Board Member · Member of Federal Parliament",
-    bio: "Lead Executive Officer for Health System Innovation and Quality at the Ministry of Health. Leads national initiatives on health care quality, the Patient Safety Friendly Hospital Framework and facility accreditation, and drives digital health transformation including telehealth and artificial intelligence.",
   },
   {
     name: "Dr. Daniel Hailemichael Burssa",
@@ -69,9 +69,9 @@ const board = [
 
 const boardPhotos: Record<string, string> = {
   "Prof. Yifru Berhan Mitke": yifruImg,
+  "Mr. Abatye Hailemariam Gebresilase": abatiyeImg,
   "Tadesse Atlabachew Abegaz (PhD Candidate)": tadesseImg,
   "Dr. Zelalem Mulatu Demme": zelalemImg,
-  "Dr. Abas Hassen Yesuf": abasImg,
   "Dr. Daniel Hailemichael Burssa": danielImg,
   "Mr. Yohannes Mitiku Diro": yohannesImg,
   "Hakim Abebech Shiferaw": hakimImg,
