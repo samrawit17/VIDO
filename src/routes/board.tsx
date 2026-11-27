@@ -4,7 +4,6 @@ import { GraphicPanel } from "@/components/graphic-panel";
 import { Navbar } from "@/components/navbar";
 import logoImg from "@/assets/VIDO-logo.png";
 import yifruImg from "@/assets/Board&Chief-Executive-profile/Professor Yifru Berhan Mitke.jpg";
-import abatiyeImg from "@/assets/Board&Chief-Executive-profile/Mr. Abatiye Hailemariyam.jpeg";
 import tadesseImg from "@/assets/Board&Chief-Executive-profile/Mr. Tadesse Atlabachew Abegaz.jpeg";
 import danielImg from "@/assets/Board&Chief-Executive-profile/Dr. Daniel Hailemichael Burssa.jpg";
 import zelalemImg from "@/assets/Board&Chief-Executive-profile/Dr. Zelalem Mulatu Demme.jpg";
@@ -22,11 +21,6 @@ const board = [
     name: "Prof. Yifru Berhan Mitke",
     role: "Board Chairperson",
     bio: "Professor of Obstetrics and Gynecology, consultant and researcher at St. Paul’s Hospital Millennium Medical College, Addis Ababa, and Scientific Advisor to the HaSET maternal and child health research program. Minister of Health of Ethiopia (2016–2018) and College Head, with Vice President rank, at Addis Ababa University and Hawassa University. Over 29 years of clinical, teaching and executive experience; co-author of more than 86 peer-reviewed publications on maternal and neonatal health.",
-  },
-  {
-    name: "Mr. Abatye Hailemariam Gebresilase",
-    role: "Deputy Chairperson",
-    bio: "Public health and development executive with over 21 years of leadership in health systems strengthening, governance, public-private partnerships and sustainable health financing in Ethiopia. Former senior roles in international and national organizations, including Marie Stopes International. On the Board he leads strategic direction, institutional governance, partnerships and resource mobilization.",
   },
   {
     name: "Tadesse Atlabachew Abegaz (PhD Candidate)",
@@ -67,7 +61,6 @@ const board = [
 
 const boardPhotos: Record<string, string> = {
   "Prof. Yifru Berhan Mitke": yifruImg,
-  "Mr. Abatye Hailemariam Gebresilase": abatiyeImg,
   "Tadesse Atlabachew Abegaz (PhD Candidate)": tadesseImg,
   "Dr. Zelalem Mulatu Demme": zelalemImg,
   "Dr. Abas Hassen Yesuf": abasImg,

@@ -25,11 +25,6 @@ const boardMembers = [
     bio: "Professor of Obstetrics and Gynecology, consultant and researcher at St. Paul’s Hospital Millennium Medical College, Addis Ababa, and Scientific Advisor to the HaSET maternal and child health research program. Minister of Health of Ethiopia (2016–2018) and College Head, with Vice President rank, at Addis Ababa University and Hawassa University. Over 29 years of clinical, teaching and executive experience; co-author of more than 86 peer-reviewed publications on maternal and neonatal health.",
   },
   {
-    name: "Mr. Abatye Hailemariam Gebresilase",
-    role: "Deputy Chairperson",
-    bio: "Public health and development executive with over 21 years of leadership in health systems strengthening, governance, public-private partnerships and sustainable health financing in Ethiopia. Former senior roles in international and national organizations, including Marie Stopes International. On the Board he leads strategic direction, institutional governance, partnerships and resource mobilization.",
-  },
-  {
     name: "Tadesse Atlabachew Abegaz (PhD Candidate)",
     role: "Executive Director & Board Secretary",
     bio: "Over two decades in health systems, policy and governance. Former Senior Special Advisor to the Minister of Health; Director General, Addis Ababa Food and Medicine Authority; Deputy Head, Addis Ababa City Health Bureau; General Director, Addis Ababa HIV/AIDS Prevention and Control Office; and Mayor of Gundo Meskel Town. Has served on more than 12 boards, led national digital health reforms and managed partnerships with WHO, USAID and the Global Fund. M.Sc. in Healthcare Management; PhD research fellow, UNISA.",
