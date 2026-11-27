@@ -142,23 +142,29 @@ function About() {
         </div>
       </section>
 
-      {/* OUR STORY */}
+      {/* OUR STORY & BACKGROUND */}
       <section className="py-20 bg-background">
         <div className="container-editorial">
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Our Story</div>
+              <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Our Story &amp; Background</div>
               <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight text-balance">A journey rooted in community, guided by <span className="italic text-gold">purpose</span>.</h2>
               <div className="w-24 h-[3px] bg-gold my-5" />
               <p className="text-muted-foreground text-sm leading-relaxed">
-                VIDO was founded by a group of like-minded Ethiopian professionals who recognized that sustainable development must be indigenous — designed by the community, for the community, and sustained by the community. Re-registered under Proclamation 1113/2019 with Registration No. 8042, VIDO has grown from a small initiative into a multi-regional organization operating across thematic axes that address the root causes of poverty and vulnerability.
+                Vital Vision Integrated began in 2021 as a volunteer club founded by a group of friends and colleagues united by a shared commitment to caring for people, birds, animals, and nature. Pooling their expertise, knowledge, financial contributions, labor, and materials, members carried out impactful community and environmental initiatives from the ground up.
               </p>
               <p className="text-muted-foreground text-sm leading-relaxed mt-4">
-                Our journey has been marked by deep engagement with local elders, women's groups, youth and government partners. Every milestone — from the first borehole in Oromia to the diaspora engagement window — reflects our commitment to listening first, acting second and transferring ownership always.
+                Driven by the remarkable and encouraging results of the club’s work, members decided to elevate the initiative into a formal non-governmental organization.
+              </p>
+              <p className="text-muted-foreground text-sm leading-relaxed mt-4">
+                In July 2026, it was officially registered with registration number 8042 and established under the Authority for Civil Society Organizations (ACSO) of the Federal Democratic Republic of Ethiopia as Vital Vision Integrated Development Organization.
+              </p>
+              <p className="text-muted-foreground text-sm leading-relaxed mt-4">
+                Today, the organization continues existing initiatives while scaling up new programs through structured, integrated project management creating lasting impact for Humanity, different communities, wildlife, birds, and the natural environment.
               </p>
             </div>
             <div className="relative">
-              <GraphicPanel className="w-full h-80 rounded-sm shadow-[var(--shadow-lift)]" tone="primary" label="Our Story" sublabel="Rooted in community, guided by purpose" />
+              <GraphicPanel className="w-full h-80 rounded-sm shadow-[var(--shadow-lift)]" tone="primary" label="Our Story & Background" sublabel="Rooted in community, guided by purpose" />
               <div className="absolute -bottom-6 -left-6 bg-primary text-primary-foreground px-6 py-4 rounded-sm shadow-lg hidden md:block">
                 <div className="font-display text-2xl leading-none">1113/2019</div>
                 <div className="text-[10px] uppercase tracking-widest mt-1">FDRE ACSO Registered</div>
