@@ -1,6 +1,9 @@
 import { createFileRoute, Link, useLocation } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { Building2, Shield, Check, ArrowRight, Heart, MapPin, Users, Scale, Phone, Mail, Linkedin } from "lucide-react";
+import {
+  Building2, Shield, Check, ArrowRight, Heart, MapPin, Users, Scale, Phone,
+  Mail, Linkedin, Globe, CheckCircle2,
+} from "lucide-react";
 import logoImg from "@/assets/VIDO-logo.png";
 import betreImg from "@/assets/Directorates/BetrePic.jpeg";
 import tadesseBelayImg from "@/assets/Directorates/Tadesse Belay.jpeg";
@@ -16,69 +19,127 @@ export const Route = createFileRoute("/governance")({
 });
 
 const boardMembers = [
-  { name: "Professor Yifru Berhan Mitke", role: "Board Chairperson", bio: "Former Minister for Ministry of Health Ethiopia, distinguished OB-GYN specialist, medical researcher, and global public health leader with over 29 years of clinical, academic, and executive experience. A recognized figure in global health innovation, leadership, and diplomacy, he has represented national and regional priorities on international stages, forging strategic global partnerships to advance health system resilience, equity, and policy reform across Ethiopia, East Africa and beyond. Currently, he works as a Senior Researcher and Executive Consultant specializing in policy development, program evaluation, and national and regional health surveys, while serving as a Scientific Advisor for the HaSET maternal and child health research program. His leadership background encompasses executive governance roles, including College Head with Vice President rank at both Addis Ababa University and Hawassa University. A prolific scholar and technical advisor, he has led 42 major consultancies and co-authored 116 peer-reviewed publications shaping regional and global health policy." },
-  { name: "Mr. Abatiye Hailemariyam", role: "Deputy Board Chairperson", bio: "Abatye Hailemariam Gebresilase is a public health and development executive with over 21 years of leadership in health systems strengthening, governance, public-private partnerships, and sustainable financing across Ethiopia. Having held senior leadership positions within leading international and national organizations, including Marie Stopes International, his career spans from frontline healthcare delivery to strategic executive management. As Deputy Chairperson of Vital Vision Integrated Development Organization (VIDO), Abatye provides strategic direction, strengthens institutional governance, fosters cross-sectoral partnerships, mobilizes resources, and guides the organization's overarching mission to deliver sustainable, inclusive, and impactful community development across Ethiopia." },
-  { name: "Mr. Tadesse Atlabachew Abegaz (PhD candidate) ", role: "Chief Executive Director and Board Secretary", bio: "Tadesse Atlabachew Abegaz (PhD candidate)  is a public health executive and development leader with over two decades of experience in health systems strengthening, policy, and institutional governance. Currently the CEO of Vital Vision Integrated Development Organization (VIDO), he previously served as Senior Special Advisor to the Ethiopian Minister of Health, Mayor of Gundo Meskel Town, and Director General of the Addis Ababa Food and Medicine Authority, Deputy Health Bureau Head, and General Director for Addis Ababa HIV/AIDS Prevention and Control Office. A veteran board leader across 12+ institutions, Tadesse has spearheaded national digital health reforms and managed major global partnerships with WHO, USAID, and The Global Fund. He holds an M.Sc. in Healthcare Management and is a PhD Research Fellow (UNISA)." },
-  { name: "Dr. Daniel Hailemichael Burssa", role: "Board Member", bio: "A highly respected public health executive and clinical policy advisor with extensive experience in health system design and medical services management. He has served in several prominent national leadership roles, most notably as the Director General of the Medical Services Directorate at the Ethiopian Federal Ministry of Health (MOH) and as a Senior Advisor to the Minister of Health. Throughout his career, Dr. Daniel has been a driving force behind national medical quality standards, pediatric care initiatives, and emergency healthcare responses, successfully bridging high-level policy with impactful clinical delivery on the ground." },
-  { name: "Dr. Zelalem Mulatu Demme", role: "Board Member", bio: "A prominent educational policymaker, academic, and currently the Head of the Addis Ababa City Administration Bureau of Education and a member of the City Council. He oversees the capital's public, private, and international school systems, championing systemic reforms, curriculum modernization, and Early Childhood Development (ECD). Notably, Dr. Zelalem spearheaded Addis Ababa's acclaimed School Feeding Program, which received international recognition with the Milan Urban Food Policy Pact Award. He holds a PhD in Political Science and International Relations from Addis Ababa University, bringing a robust academic foundation to his leadership of the city's education system." },
-  { name: "Mr. Yohannes Mitiku Diro", role: "Board Member", bio: "A highly accomplished public administrator and governance expert with a distinguished career in regional and municipal leadership. He has served in key executive positions within the Oromia Regional State and as the Head of the Mayor's Office (Cabinet Secretariat) for the Addis Ababa City Administration. With extensive experience in public policy execution, urban governance, and inter-governmental coordination, Mr. Yohannes is recognized for his strategic leadership in streamlining municipal operations, managing cabinet affairs, and driving impactful development initiatives that bridge regional and capital-city administrations." },
-  { name: "Hakim Abebech Shiferaw", role: "Board Member", bio: "A highly revered traditional medicine expert, conservationist, and honored community leader in Ethiopia. As a 52nd-generation healer who began her training at just five years old, she carries a profound ancestral lineage of indigenous medical and botanical knowledge. She is the founder and manager of the Deshet Traditional Medicine and Medicinal Plants Research Centre, where she oversees a dedicated field gene bank preserving over 600 native species of medicinal plants. Highly respected for her efforts to bridge traditional wisdom with modern science, Hakim Abebech has collaborated with the Federal Ministry of Health on key botanical research and remains a powerful, passionate voice for protecting Ethiopia's ecological heritage and indigenous flora." },
-  { name: "Dr. Abas Hassen Yesuf", role: "Board Member and Member of Federal Parliament", bio: "Dr. Abas Hassen Yesuf is a prominent Ethiopian public health executive and medical leader serving as the Lead Executive Officer for Health System Innovation and Quality at the Ministry of Health of Ethiopia. He leads national initiatives to enhance healthcare quality, institutionalize the Patient Safety Friendly Hospital Framework, and establish facility accreditation systems. Additionally, Dr. Abas drives national digital health transformations, integrating artificial intelligence, telehealth, and innovative digital frameworks to strengthen healthcare delivery across Ethiopia." },
-  { name: "Dr. Merawi Goshu", role: "Board Member", bio: "Dr. Merawi Goshu is an Ethiopian educational expert, psychological advocate, and the Founder of EREGEB Educational Services. With a profound commitment to educational reform and child development, he advocates for modernizing learning systems, prioritizing student psychological well-being, and transforming traditional academic practices. Through EREGEB Educational Services, Dr. Merawi promotes holistic learning frameworks, student mental health awareness, and constructive parenting approaches across Ethiopia. A prominent thought leader, his work challenges conventional teaching methods, inspiring educators, parents, and policymakers to foster resilience, critical thinking, and inclusive learning environments that empower youth to reach their full potential." },
+  {
+    name: "Prof. Yifru Berhan Mitke",
+    role: "Board Chairperson",
+    bio: "Professor of Obstetrics and Gynecology, consultant and researcher at St. Paul’s Hospital Millennium Medical College, Addis Ababa, and Scientific Advisor to the HaSET maternal and child health research program. Minister of Health of Ethiopia (2016–2018) and College Head, with Vice President rank, at Addis Ababa University and Hawassa University. Over 29 years of clinical, teaching and executive experience; co-author of more than 86 peer-reviewed publications on maternal and neonatal health.",
+  },
+  {
+    name: "Mr. Abatye Hailemariam Gebresilase",
+    role: "Deputy Chairperson",
+    bio: "Public health and development executive with over 21 years of leadership in health systems strengthening, governance, public-private partnerships and sustainable health financing in Ethiopia. Former senior roles in international and national organizations, including Marie Stopes International. On the Board he leads strategic direction, institutional governance, partnerships and resource mobilization.",
+  },
+  {
+    name: "Tadesse Atlabachew Abegaz (PhD Candidate)",
+    role: "Executive Director & Board Secretary",
+    bio: "Over two decades in health systems, policy and governance. Former Senior Special Advisor to the Minister of Health; Director General, Addis Ababa Food and Medicine Authority; Deputy Head, Addis Ababa City Health Bureau; General Director, Addis Ababa HIV/AIDS Prevention and Control Office; and Mayor of Gundo Meskel Town. Has served on more than 12 boards, led national digital health reforms and managed partnerships with WHO, USAID and the Global Fund. M.Sc. in Healthcare Management; PhD research fellow, UNISA.",
+  },
+  {
+    name: "Dr. Zelalem Mulatu Demme",
+    role: "Board Member",
+    bio: "Head of the Addis Ababa City Administration Education Bureau and member of the City Council, overseeing the city’s public, private and international schools. Led the city’s School Feeding Program, winner of the Milan Urban Food Policy Pact Award, along with curriculum modernization and early childhood development reforms. PhD in Political Science and International Relations, Addis Ababa University.",
+  },
+  {
+    name: "Dr. Abas Hassen Yesuf",
+    role: "Board Member · Member of Federal Parliament",
+    bio: "Lead Executive Officer for Health System Innovation and Quality at the Ministry of Health. Leads national initiatives on health care quality, the Patient Safety Friendly Hospital Framework and facility accreditation, and drives digital health transformation including telehealth and artificial intelligence.",
+  },
+  {
+    name: "Dr. Daniel Hailemichael Burssa",
+    role: "Board Member",
+    bio: "Public health executive and clinical policy advisor. Former Director General of the Medical Services Directorate at the Federal Ministry of Health and Senior Advisor to the Minister of Health. Has led national medical quality standards, pediatric care initiatives and emergency health care response.",
+  },
+  {
+    name: "Mr. Yohannes Mitiku Diro",
+    role: "Board Member",
+    bio: "Public administrator and governance expert. Former executive in the Oromia Regional State and Head of the Mayor’s Office (Cabinet Secretariat) of the Addis Ababa City Administration, with extensive experience in public policy execution, urban governance and intergovernmental coordination.",
+  },
+  {
+    name: "Hakim Abebech Shiferaw",
+    role: "Board Member",
+    bio: "Traditional medicine practitioner, conservationist and community leader; a 52nd-generation healer. Founder of the Deshet Traditional Medicine and Medicinal Plants Research Centre, whose field gene bank preserves over 600 native medicinal plant species. Has collaborated with the Federal Ministry of Health on botanical research.",
+  },
+  {
+    name: "Dr. Merawi Goshu",
+    role: "Board Member",
+    bio: "Education expert and founder of EREGEB Educational Services. Promotes modern learning systems, student psychological well-being, constructive parenting and inclusive learning environments that help young people reach their potential.",
+  },
 ];
 
-const departments = [
+const programDirectorates = [
   {
     name: "Health & Education Directorate",
     director: "Dr. Samuele Mengistu Urge",
     role: "Director",
+    category: "Program Directorate",
     photo: samueleImg,
     focus: [
-      "Strengthening health systems",
-      "Expanding access to quality education",
-      "Building institutional capacity",
+      "Strengthening kebele primary health care delivery and health systems",
+      "Expanding Early Childhood Development (ECD) and quality basic education",
+      "Building institutional capacity and health extension worker training",
     ],
   },
   {
     name: "Environment & Agriculture Directorate",
     director: "Amare Mekonen",
     role: "Director",
+    category: "Program Directorate",
     photo: amareMekonenImg,
-    focus: ["Promoting sustainable agriculture", "Environmental protection", "Climate resilience"],
+    focus: [
+      "Promoting climate-resilient conservation agriculture and soil fertility",
+      "Environmental protection, watershed management, and reforestation",
+      "Community indigenous seed banks and climate disaster risk reduction",
+    ],
   },
   {
     name: "Peace, Youth & Digital Directorate",
     director: "Tadesse Belay",
     role: "Director",
+    category: "Program Directorate",
     photo: tadesseBelayImg,
-    focus: ["Empowering youth", "Advancing peacebuilding initiatives", "Enhancing digital literacy and innovation"],
+    focus: [
+      "Empowering youth and women through market-relevant vocational enterprise",
+      "Advancing community-led traditional reconciliation and peacebuilding",
+      "Enhancing digital literacy, innovative tech adoption, and youth inclusion",
+    ],
   },
+];
+
+const supportDirectorates = [
   {
     name: "Finance & HR Administration Directorate",
     director: "Selamawit Ayenew",
     role: "Director",
+    category: "Support Directorate",
     photo: selamAyenewImg,
-    focus: ["Managing financial transparency", "Strengthening HR systems", "Organizational administration"],
+    focus: [
+      "Managing financial transparency, project accounting, and internal controls",
+      "Human resources development, staff safeguarding, and recruitment",
+      "Compliance with federal ACSO regulations and statutory annual audits",
+    ],
   },
   {
     name: "Partnership & Resource Mobilization Directorate",
-    director: "Dr Aweke Moges",
+    director: "Dr. Aweke Moges",
     role: "Director",
+    category: "Support Directorate",
     photo: awekeImg,
-    focus: ["Building partnerships", "Mobilizing resources", "Ensuring accountability through monitoring & evaluation"],
+    focus: [
+      "Fostering strategic alliances with UN agencies, bilateral donors, and INGOs",
+      "Mobilizing diversified capital, grant proposals, and philanthropic partnerships",
+      "Facilitating public-private collaborations and donor compliance alignment",
+    ],
   },
   {
     name: "Monitoring & Evaluation Directorate",
     director: "Tegegne Akililu",
     role: "Director",
+    category: "Support Directorate",
     photo: tegegneAkliluImg,
     focus: [
-      "Performance tracking",
-      "Data collection & analysis",
-      "Accountability & transparency",
-      "Impact assessment",
-      "Learning & adaptation",
-      "Reporting",
+      "MEAL framework governance, results tracking, and disaggregated indicators",
+      "Data collection, impact assessments, baselines, and endline evaluations",
+      "Quarterly accountability reporting directly to the Board of Directors",
     ],
   },
   {
@@ -86,37 +147,39 @@ const departments = [
     name: "Information Technology Directorate",
     director: "BetreMariyam Yosef",
     role: "IT Advisor",
+    category: "Support Directorate",
     photo: betreImg,
     linkedin: "https://www.linkedin.com/in/betremariyamyosef/",
     focus: [
-      "Digital transformation & innovation",
-      "ICT infrastructure development",
-      "Cybersecurity & data protection",
-      "Systems integration & automation",
-      "Capacity building & digital literacy",
-      "Data management & analytics",
-    ],
-  },
-  {
-    name: "Deputy Executive Officer",
-    director: "Mr. Mandefro Haile",
-    role: "",
-    photo: mandefroImg,
-    focus: [
-      "Organizational Leadership & Governance",
-      "Coordination & Oversight",
-      "Capacity Building & Staff Development",
-      "Monitoring, Evaluation & Reporting",
-      "Representation & Advocacy",
+      "Digital transformation, infrastructure development, and systems integration",
+      "Cybersecurity, institutional data protection, and enterprise platforms",
+      "Capacity building, digital literacy outreach, and program analytics",
     ],
   },
 ];
 
-const principles = [
-  { icon: Shield, title: "Transparency", desc: "All board proceedings, financial reports and program evaluations are documented and accessible. Quarterly reports are published and reviewed by the Executive Board." },
-  { icon: Shield, title: "Accountability", desc: "Every expenditure is tracked against program objectives under a zero-leakage disbursement policy. The board conducts annual fiduciary audits." },
-  { icon: Shield, title: "MEAL Framework", desc: "Monitoring, Evaluation, Accountability and Learning governs every program cycle. Community feedback loops ensure programs adapt to on-the-ground realities." },
-  { icon: Shield, title: "Community Participation", desc: "Communities are represented in planning, implementation and evaluation. Beneficiary feedback mechanisms are embedded in every project design." },
+const executiveOps = [
+  {
+    name: "Deputy Executive Officer",
+    director: "Mr. Mandefro Haile",
+    role: "Deputy Executive Officer",
+    category: "Executive Leadership",
+    photo: mandefroImg,
+    focus: [
+      "Operational leadership, inter-directorate coordination, and field oversight",
+      "Organizational capacity building and operational staff development",
+      "Program monitoring, quality assurance, representation, and advocacy",
+    ],
+  },
+];
+
+const governanceCommitments = [
+  { title: "Statutory Independence", desc: "Annual conflict-of-interest declarations; board members recuse themselves from decisions involving government entities they serve." },
+  { title: "Statutory Independent Audit", desc: "Mandatory annual audit conducted by a licensed, certified independent accounting firm under ACSO standards." },
+  { title: "Zero-Leakage Fiduciary Policy", desc: "Rigorous segregation of duties, dedicated project accounts, and transparent competitive procurement." },
+  { title: "PSEA & Safeguarding", desc: "Zero tolerance for sexual exploitation, abuse, and harassment with dedicated focal points and training." },
+  { title: "Accountability to Affected People", desc: "Community-based feedback and complaints mechanisms active in all field operational zones." },
+  { title: "Quarterly Board Reviews", desc: "Quarterly review of programmatic MEAL metrics, financial disclosures, and operational benchmarks." },
 ];
 
 function Governance() {
@@ -133,10 +196,7 @@ function Governance() {
       }
     };
 
-    // Immediate attempt after render
     scrollToHash();
-
-    // Staggered attempts to account for hydration, layout reflow, and image loading
     const timer1 = setTimeout(scrollToHash, 150);
     const timer2 = setTimeout(scrollToHash, 500);
 
@@ -156,19 +216,23 @@ function Governance() {
           <div className="flex items-center gap-4 opacity-90">
             <Link to="/" className="hover:opacity-100">&larr; Home</Link>
             <span className="opacity-40">|</span>
-            <a href="#contact" className="hover:opacity-100">Contact</a>
+            <Link to="/contact" className="hover:opacity-100">Contact</Link>
           </div>
           <div className="flex items-center gap-4">
-            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Ethiopia</span>
+            <span className="flex items-center gap-1"><MapPin className="w-3.5 h-3.5" /> Africa Building, Jemmo Michael, Addis Ababa</span>
           </div>
         </div>
       </div>
 
       {/* MAIN NAV */}
-      <header className="bg-primary text-primary-foreground border-t border-white/10">
+      <header className="bg-primary text-primary-foreground border-t border-white/10 sticky top-0 z-40 backdrop-blur bg-primary/95">
         <div className="container-editorial flex items-center justify-between py-3">
           <Link to="/" className="flex items-center gap-3">
             <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
+            <div className="leading-tight">
+              <div className="font-display text-lg">VIDO</div>
+              <div className="text-[10px] uppercase tracking-widest opacity-80">Vital Vision Integrated Development</div>
+            </div>
           </Link>
           <nav className="hidden lg:flex items-center gap-7 text-sm">
             <Link to="/" className="hover:text-gold">Home</Link>
@@ -181,23 +245,23 @@ function Governance() {
             <Link to="/contact" className="hover:text-gold">Contact</Link>
           </nav>
           <div className="flex items-center gap-3">
-            <Link to="/" hash="donate" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Donate <Heart className="w-4 h-4" />
+            <Link to="/contact" className="hidden md:inline-flex items-center gap-2 bg-gold text-gold-foreground px-4 py-2 rounded-sm text-sm font-semibold hover:brightness-110 transition">
+              Partner With Us <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </header>
 
       {/* HERO */}
-      <section className="bg-primary text-primary-foreground py-20 md:py-28">
+      <section className="bg-primary text-primary-foreground py-20 md:py-24">
         <div className="container-editorial text-center max-w-3xl">
-          <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Governance & Accountability</div>
+          <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Institutional Oversight &amp; Compliance</div>
           <h1 className="font-display text-4xl md:text-6xl leading-[1.05] text-balance">
-            Governance
+            Governance &amp; <span className="italic text-gold">Structure</span>
           </h1>
           <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
           <p className="text-sm md:text-base opacity-90 max-w-2xl mx-auto leading-relaxed">
-            VIDO is legally registered under the FDRE ACSO Proclamation No. 1113/2019 with Registration No. 8042. Our governance framework ensures transparency, accountability and community ownership at every level — from the General Assembly to the field office.
+            Registered at the federal level with the Authority for Civil Society Organizations (ACSO) under Proclamation No. 1113/2019 with Registration No. 8042. Our governance architecture guarantees transparency, ethical stewardship, and community empowerment.
           </p>
         </div>
       </section>
@@ -206,223 +270,191 @@ function Governance() {
       <section className="py-20 bg-muted">
         <div className="container-editorial">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Our Structure</div>
-            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Organogram</h2>
+            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Section 09 · Accountability Flow</div>
+            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Organizational Structure</h2>
             <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-            <p className="text-muted-foreground text-sm">The governance hierarchy flows from the supreme body through the board to daily operational leadership.</p>
+            <p className="text-muted-foreground text-sm">
+              The General Assembly elects the Board of Directors, which sets policy and oversees the Executive Director. Daily operations are driven through three program and four support directorates.
+            </p>
           </div>
-          <div className="max-w-2xl mx-auto space-y-6">
-            <div className="border-l-4 border-gold p-5 bg-background shadow-sm">
+
+          <div className="max-w-3xl mx-auto space-y-4">
+            <div className="border-l-4 border-gold p-6 bg-background shadow-sm">
               <div className="flex items-center gap-3">
-                <Building2 className="w-5 h-5 text-gold shrink-0" />
+                <Building2 className="w-6 h-6 text-gold shrink-0" />
                 <div>
-                  <div className="font-display text-xl text-primary">General Assembly</div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-widest">The Supreme Body</div>
+                  <div className="font-display text-2xl text-primary">General Assembly</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-widest font-semibold">The Supreme Body</div>
                 </div>
               </div>
-              <p className="text-sm text-muted-foreground mt-3 leading-relaxed">The highest authority of VIDO. Comprised of all founding and general members who set the strategic direction, elect the Executive Board and approve annual plans and budgets.</p>
+              <p className="text-xs md:text-sm text-muted-foreground mt-3 leading-relaxed">
+                The supreme authority of VIDO, comprised of member professionals. The General Assembly reviews overall organizational performance, sets long-term strategy, and elects the Board of Directors.
+              </p>
             </div>
-            <div className="border-l-4 border-gold p-5 bg-background shadow-sm ml-8">
+
+            <div className="border-l-4 border-gold p-6 bg-background shadow-sm ml-6 md:ml-10">
               <div className="flex items-center gap-3">
-                <Users className="w-5 h-5 text-gold shrink-0" />
+                <Users className="w-6 h-6 text-gold shrink-0" />
                 <div>
-                  <div className="font-display text-xl text-primary">Executive Board</div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-widest">Strategic Direction</div>
+                  <div className="font-display text-2xl text-primary">Board of Directors</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-widest font-semibold">Strategic Direction &amp; Fiduciary Oversight (9 Members)</div>
                 </div>
               </div>
-              <p className="text-sm text-muted-foreground mt-3 leading-relaxed">Nine-member board responsible for governance, policy approval, financial oversight and ensuring mission alignment. Board members serve staggered terms and meet quarterly.</p>
+              <p className="text-xs md:text-sm text-muted-foreground mt-3 leading-relaxed">
+                Chaired by Prof. Yifru Berhan Mitke (former Minister of Health). The Board approves annual plans, budgets, policies, and external auditors, meeting quarterly to review MEAL progress.
+              </p>
             </div>
-            <div className="border-l-4 border-gold p-5 bg-background shadow-sm ml-16">
+
+            <div className="border-l-4 border-gold p-6 bg-background shadow-sm ml-12 md:ml-20">
               <div className="flex items-center gap-3">
-                <Building2 className="w-5 h-5 text-gold shrink-0" />
+                <Building2 className="w-6 h-6 text-gold shrink-0" />
                 <div>
-                  <div className="font-display text-xl text-primary">Executive Director</div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-widest">Daily Operations · Mr. Tadesse Atlabachew Abegaz (PhD candidate) </div>
+                  <div className="font-display text-2xl text-primary">Executive Director &amp; Board Secretary</div>
+                  <div className="text-xs text-muted-foreground uppercase tracking-widest font-semibold">Day-to-Day Operations · Tadesse Atlabachew Abegaz (PhD Candidate)</div>
                 </div>
               </div>
-              <p className="text-sm text-muted-foreground mt-3 leading-relaxed">Appointed by the Executive Board, the Executive Director leads day-to-day operations, oversees all thematic programs, manages staff and ensures implementation of board decisions across nine regions.</p>
+              <p className="text-xs md:text-sm text-muted-foreground mt-3 leading-relaxed">
+                Leads executive management and country operations, manages staff, and coordinates program delivery across all regional operational zones, accountable directly to the Board of Directors.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* BOARD MEMBERS */}
+      {/* DIRECTORATES: PROGRAM & SUPPORT */}
       <section className="py-20 bg-background">
         <div className="container-editorial">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Leadership</div>
-            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Board Members</h2>
+            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Operational Backbone</div>
+            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Seven Directorates</h2>
             <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-            <p className="text-muted-foreground text-sm">The Executive Board brings together expertise in governance, health, education, finance, law and community development.</p>
+            <p className="text-muted-foreground text-sm">
+              Divided into 3 Program Directorates and 4 Support Directorates, supported by the Deputy Executive Officer.
+            </p>
           </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {boardMembers.map((m) => (
-              <div key={m.name} className="border border-border p-6 bg-muted/30 hover:border-gold transition">
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-display font-bold text-sm shrink-0">
-                    {m.name.split(" ").map(w => w[0]).join("").slice(0, 2)}
+
+          {/* Program Directorates */}
+          <div className="mb-12">
+            <div className="border-b border-gold/40 pb-2 mb-6 flex items-center justify-between">
+              <h3 className="font-display text-2xl text-primary">Program Directorates (3)</h3>
+              <span className="text-xs text-muted-foreground uppercase tracking-widest">Core Field Delivery</span>
+            </div>
+            <div className="grid md:grid-cols-3 gap-6">
+              {programDirectorates.map((d) => (
+                <article key={d.name} className="flex flex-col bg-muted/20 border border-border overflow-hidden hover:border-gold transition duration-300">
+                  <div className="relative h-56 bg-muted flex items-center justify-center p-5 overflow-hidden">
+                    {d.photo && (
+                      <img src={d.photo} alt={d.director} className="max-h-full w-auto object-contain shadow-[var(--shadow-soft)]" />
+                    )}
+                    <div className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-gold via-gold/60 to-transparent" />
                   </div>
-                  <div>
-                    <div className="font-display text-[15px] text-primary leading-tight">{m.name}</div>
-                    <div className="text-[10px] uppercase tracking-widest text-gold font-semibold">{m.role}</div>
+                  <div className="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                      <div className="text-[10px] uppercase tracking-[0.3em] text-gold font-semibold">{d.category}</div>
+                      <div className="font-display text-xl text-primary mt-1">{d.name}</div>
+                      <div className="text-sm font-semibold text-foreground/80 mt-1">{d.director} — <span className="font-normal text-muted-foreground">{d.role}</span></div>
+                      <div className="mt-4 pt-4 border-t border-border space-y-2">
+                        {d.focus.map((f) => (
+                          <div key={f} className="text-xs text-muted-foreground flex items-start gap-2">
+                            <Check className="w-3.5 h-3.5 text-gold shrink-0 mt-0.5" />
+                            <span>{f}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <p className="text-sm text-muted-foreground leading-relaxed">{m.bio}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* Support Directorates */}
+          <div className="mb-12">
+            <div className="border-b border-gold/40 pb-2 mb-6 flex items-center justify-between">
+              <h3 className="font-display text-2xl text-primary">Support Directorates (4)</h3>
+              <span className="text-xs text-muted-foreground uppercase tracking-widest">Fiduciary, Compliance &amp; Technology</span>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {supportDirectorates.map((d) => (
+                <article key={d.name} id={d.id} className="flex flex-col bg-muted/20 border border-border overflow-hidden hover:border-gold transition duration-300">
+                  <div className="relative h-52 bg-muted flex items-center justify-center p-4 overflow-hidden">
+                    {d.photo && (
+                      <img src={d.photo} alt={d.director} className="max-h-full w-auto object-contain shadow-[var(--shadow-soft)]" />
+                    )}
+                    <div className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-gold via-gold/60 to-transparent" />
+                  </div>
+                  <div className="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                      <div className="text-[10px] uppercase tracking-[0.3em] text-gold font-semibold">{d.category}</div>
+                      <div className="font-display text-lg text-primary mt-1 leading-snug">{d.name}</div>
+                      <div className="text-xs font-semibold text-foreground/90 mt-1">
+                        {d.director} {d.role && <span className="font-normal text-muted-foreground">({d.role})</span>}
+                      </div>
+                      {d.linkedin && (
+                        <a href={d.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs text-gold hover:underline mt-1">
+                          <Linkedin className="w-3.5 h-3.5" /> LinkedIn Profile
+                        </a>
+                      )}
+                      <div className="mt-3 pt-3 border-t border-border space-y-1.5">
+                        {d.focus.map((f) => (
+                          <div key={f} className="text-[11px] text-muted-foreground flex items-start gap-1.5">
+                            <Check className="w-3 h-3 text-gold shrink-0 mt-0.5" />
+                            <span>{f}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* Deputy Executive Officer */}
+          <div className="max-w-xl mx-auto mt-10">
+            <article className="flex flex-col md:flex-row bg-muted/30 border border-border overflow-hidden hover:border-gold transition">
+              <div className="relative w-full md:w-48 h-56 md:h-auto bg-muted flex items-center justify-center p-4">
+                <img src={executiveOps[0].photo} alt={executiveOps[0].director} className="max-h-full w-auto object-contain" />
               </div>
-            ))}
+              <div className="p-6 flex-1">
+                <div className="text-[10px] uppercase tracking-widest text-gold font-semibold">Executive Operations</div>
+                <div className="font-display text-2xl text-primary mt-1">{executiveOps[0].name}</div>
+                <div className="font-semibold text-foreground/90 text-sm mt-0.5">{executiveOps[0].director}</div>
+                <div className="mt-3 pt-3 border-t border-border space-y-1.5">
+                  {executiveOps[0].focus.map((f) => (
+                    <div key={f} className="text-xs text-muted-foreground flex items-start gap-2">
+                      <Check className="w-3.5 h-3.5 text-gold shrink-0 mt-0.5" />
+                      <span>{f}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      {/* DEPARTMENTS */}
+      {/* COMMITMENTS & FIDUCIARY POLICIES (SECTION 11) */}
       <section className="py-20 bg-muted">
         <div className="container-editorial">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Operational Structure</div>
-            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Directorates</h2>
+            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Section 11 · Institutional Integrity</div>
+            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Governance &amp; Fiduciary Commitments</h2>
             <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-            <p className="text-muted-foreground text-sm">Programs and operations are delivered through specialized directorates and executive leadership, each reporting to the Executive Director.</p>
+            <p className="text-muted-foreground text-sm">
+              Committed to the financial, safeguarding, and accountability standards required by UN agencies and international partners.
+            </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {departments.map((d) => (
-              <article
-                key={d.name + d.director}
-                id={d.id}
-                style={d.id ? { scrollMarginTop: "100px" } : undefined}
-                className={`group flex flex-col bg-background border border-border overflow-hidden hover:border-gold hover:-translate-y-1 transition duration-300 ${
-                  d.id ? "scroll-mt-24 md:scroll-mt-28" : ""
-                }`}
-              >
-                <div className="relative h-56 bg-muted flex items-center justify-center p-5 overflow-hidden">
-                  {d.photo ? (
-                    <img
-                      src={d.photo}
-                      alt={d.director}
-                      className="max-h-full w-auto object-contain shadow-[var(--shadow-soft)]"
-                    />
-                  ) : (
-                    <div className="w-20 h-20 rounded-full bg-gradient-to-br from-primary/10 to-gold/10 border border-gold/30 flex items-center justify-center font-display font-bold text-xl text-primary/70 shrink-0">
-                      {d.director.replace(/^(Mr\.|Dr\.)\s+/i, "").split(/\s+/).map(w => w[0]).slice(0, 2).join("")}
-                    </div>
-                  )}
-                  <div className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-gold via-gold/60 to-transparent" />
+            {governanceCommitments.map((c) => (
+              <div key={c.title} className="border border-border bg-background p-6 hover:border-gold transition">
+                <div className="w-10 h-10 rounded-sm bg-primary/10 text-primary flex items-center justify-center mb-4">
+                  <Shield className="w-5 h-5 text-gold" />
                 </div>
-                <div className="p-6 flex-1 flex flex-col">
-                  <div className="text-[10px] uppercase tracking-[0.3em] text-gold font-semibold">{d.name}</div>
-                  {d.linkedin ? (
-                    <a
-                      href={d.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-1.5 font-display text-xl text-primary leading-snug inline-flex items-center gap-2 hover:text-gold transition-colors"
-                    >
-                      {d.director} <Linkedin className="w-4 h-4 text-gold" />
-                    </a>
-                  ) : (
-                    <div className="mt-1.5 font-display text-xl text-primary leading-snug">{d.director}</div>
-                  )}
-                  {d.role && <div className="text-xs text-muted-foreground mt-1">{d.role}</div>}
-                  <div className="mt-4 pt-4 border-t border-border space-y-2">
-                    {d.focus.map((f) => (
-                      <div key={f} className="text-xs text-muted-foreground leading-relaxed flex items-start gap-2.5">
-                        <Check className="w-3.5 h-3.5 text-gold mt-0.5 shrink-0" /> {f}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* GOVERNANCE PRINCIPLES */}
-      <section className="py-20 bg-background">
-        <div className="container-editorial">
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Our Commitment</div>
-            <h2 className="font-display text-3xl md:text-4xl text-primary leading-tight">Governance Principles</h2>
-            <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-            <p className="text-muted-foreground text-sm">Four pillars that guide every decision, program and partnership.</p>
-          </div>
-          <div className="grid md:grid-cols-4 gap-5">
-            {principles.map((p) => (
-              <div key={p.title} className="border border-border bg-muted/30 p-6 hover:border-gold transition text-center">
-                <div className="w-12 h-12 bg-gold/20 text-gold-foreground flex items-center justify-center rounded-full mx-auto mb-4">
-                  <p.icon className="w-6 h-6" />
-                </div>
-                <div className="font-display text-xl text-primary">{p.title}</div>
-                <p className="text-sm text-muted-foreground mt-3 leading-relaxed">{p.desc}</p>
+                <div className="font-display text-xl text-primary">{c.title}</div>
+                <p className="text-xs text-muted-foreground mt-2 leading-relaxed">{c.desc}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* LEGAL & COMPLIANCE */}
-      <section className="py-20 bg-ink text-primary-foreground">
-        <div className="container-editorial">
-          <div className="max-w-3xl mx-auto">
-            <div className="text-center max-w-2xl mx-auto mb-12">
-              <div className="text-[11px] uppercase tracking-[0.3em] text-gold mb-3">Legal Framework</div>
-              <h2 className="font-display text-3xl md:text-4xl leading-tight">Legal & Compliance</h2>
-              <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-            </div>
-            <div className="border border-white/10 p-8 md:p-10">
-              <div className="flex items-start gap-4">
-                <Scale className="w-8 h-8 text-gold shrink-0 mt-1" />
-                <div>
-                  <div className="font-display text-2xl mb-2">Registered under Proclamation No. 1113/2019 with Registration No. 8042</div>
-                  <p className="opacity-85 text-sm leading-relaxed">
-                    VIDO is fully registered with the Federal Democratic Republic of Ethiopia's Authority for Civil Society Organizations (ACSO) under Proclamation No. 1113/2019 with Registration No. 8042. This legal framework governs all aspects of our operations — from financial reporting and board composition to program implementation and partnership agreements.
-                  </p>
-                  <div className="mt-6 space-y-3">
-                    <div className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-gold mt-0.5 shrink-0" />
-                      <span className="text-sm opacity-85">Full ACSO compliance with annual renewal and reporting</span>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-gold mt-0.5 shrink-0" />
-                      <span className="text-sm opacity-85">Executive Board oversight of all financial and programmatic decisions</span>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-gold mt-0.5 shrink-0" />
-                      <span className="text-sm opacity-85">MEAL framework with quarterly board-reviewed accountability reports</span>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-gold mt-0.5 shrink-0" />
-                      <span className="text-sm opacity-85">Zero-leakage disbursement policy with annual external audit</span>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-gold mt-0.5 shrink-0" />
-                      <span className="text-sm opacity-85">Community feedback and grievance mechanisms embedded in every program</span>
-                    </div>
-                  </div>
-                  <div className="mt-6 text-xs opacity-70 border-t border-white/10 pt-4">
-                    Certificate of Registration No. 8042 · Issued by FDRE ACSO
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-20 bg-background">
-        <div className="container-editorial text-center max-w-2xl">
-          <h2 className="font-display text-3xl text-primary">Transparency in action</h2>
-          <div className="w-16 h-[3px] bg-gold mx-auto my-5" />
-          <p className="text-sm text-muted-foreground leading-relaxed">
-            VIDO's governance documents, annual reports and board resolutions are available for review by partners, donors and the public. We believe that transparency is not a policy — it is a practice.
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link to="/programs" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-sm text-sm font-semibold hover:brightness-110 transition">
-              Explore Our Programs <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link to="/" hash="donate" className="inline-flex items-center gap-2 border border-primary text-primary px-6 py-3 rounded-sm text-sm font-semibold hover:bg-primary hover:text-primary-foreground transition">
-              Support Our Mission <Heart className="w-4 h-4" />
-            </Link>
           </div>
         </div>
       </section>
@@ -433,54 +465,58 @@ function Governance() {
           <div>
             <div className="flex items-center gap-3">
               <img src={logoImg} alt="VIDO" className="h-10 w-auto" />
+              <div>
+                <div className="font-display text-lg">VIDO</div>
+                <div className="text-[10px] uppercase tracking-widest opacity-70">Vital Vision Integrated Development</div>
+              </div>
             </div>
-            <p className="text-xs opacity-80 mt-4 leading-relaxed">Vital Vision Integrated Development Organization — an indigenous, non-governmental, non-profit and non-religious organization legally re-registered by FDRE ACSO under Proclamation No. 1113/2019 with Registration No. 8042.</p>
+            <p className="text-xs opacity-80 mt-4 leading-relaxed">
+              Vital Vision Integrated Development Organization — an indigenous, non-governmental, not-for-profit, non-religious, and non-political organization officially registered with FDRE ACSO under Proclamation No. 1113/2019 with Registration No. 8042.
+            </p>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Explore</div>
             <ul className="space-y-2 text-sm opacity-90">
               <li><Link to="/" className="hover:text-gold">Home</Link></li>
-              <li><Link to="/about" className="hover:text-gold">About</Link></li>
+              <li><Link to="/about" className="hover:text-gold">About Us</Link></li>
               <li><Link to="/programs" className="hover:text-gold">Thematic Focus</Link></li>
               <li><Link to="/governance" className="hover:text-gold">Governance</Link></li>
               <li><Link to="/board" className="hover:text-gold">Board & CEO</Link></li>
               <li><Link to="/news" className="hover:text-gold">News & Events</Link></li>
-              <li><Link to="/diaspora" className="hover:text-gold">Diaspora</Link></li>
+              <li><Link to="/diaspora" className="hover:text-gold">Diaspora Window</Link></li>
             </ul>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Contact Us</div>
             <ul className="space-y-2 text-sm opacity-90">
-              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /> +251 937 594 444</li>
-              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /> +251 911 340 619</li>
-              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /> +251 911 065 810</li>
-              <li className="flex items-start gap-2"><Mail className="w-4 h-4 mt-0.5 shrink-0" /> vitalvisionintegrated@gmail.com</li>
+              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /> +251 937 594 444 (Mobile)</li>
+              <li className="flex items-start gap-2"><Phone className="w-4 h-4 mt-0.5 shrink-0" /> +251 978 787 601 (Office)</li>
+              <li className="flex items-start gap-2"><Mail className="w-4 h-4 mt-0.5 shrink-0" /> tadeat@vitalvisiondevelopment.org</li>
+              <li className="flex items-start gap-2"><Globe className="w-4 h-4 mt-0.5 shrink-0" /> www.vitalvisiondevelopment.org</li>
             </ul>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Headquarters</div>
             <ul className="space-y-2 text-sm opacity-90">
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> <span>Hiwot Corner Center, Nifas Silk Lafto — Wereda 11<br />Addis Ababa, Ethiopia</span></li>
-              <li className="opacity-80 text-xs mt-3">Executive Director<br /><span className="opacity-100">Mr. Tadesse Atlabachew Abegaz (PhD candidate) </span></li>
+              <li className="flex items-start gap-2">
+                <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
+                <span>Africa Building, 2nd Floor, Office No. 209, Jemmo Michael, Nifas Silk-Lafto Sub-City, Addis Ababa, Ethiopia · P.O. Box 8058</span>
+              </li>
+              <li className="opacity-80 text-xs mt-3">
+                Executive Director<br />
+                <span className="opacity-100 font-semibold">Tadesse Atlabachew Abegaz (PhD Candidate)</span>
+              </li>
             </ul>
           </div>
         </div>
         <div className="border-t border-white/10">
           <div className="container-editorial py-5 flex items-center justify-between flex-wrap gap-4 text-xs opacity-70">
-            <div>&copy; {new Date().getFullYear()} Vital Vision Integrated Development Organization. All rights reserved.</div>
+            <div>© {new Date().getFullYear()} Vital Vision Integrated Development Organization. All rights reserved.</div>
             <div className="flex gap-4">
-              <Link to="/" className="hover:text-gold">Privacy</Link>
-              <Link to="/" className="hover:text-gold">Terms</Link>
               <Link to="/governance" className="hover:text-gold">Governance</Link>
+              <Link to="/about" className="hover:text-gold">Commitments</Link>
+              <Link to="/contact" className="hover:text-gold">Contact</Link>
             </div>
-          </div>
-        </div>
-        <div className="border-t border-white/10">
-          <div className="container-editorial py-4 flex items-center justify-center gap-2 text-[11px] opacity-60">
-            <span>powered by</span>
-            <a href="https://afrodigital.dev/" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 opacity-90">
-              <img src="https://afrodigital.dev/assets/logo-DlzEpGU4.png" alt="Afro Digital" className="h-4 w-auto" />
-            </a>
           </div>
         </div>
       </footer>

@@ -143,7 +143,9 @@ function News() {
                 <div className="text-[10px] uppercase tracking-widest opacity-70">Vital Vision Integrated Development</div>
               </div>
             </div>
-            <p className="text-xs opacity-80 mt-4 leading-relaxed">Vital Vision Integrated Development Organization — an indigenous, non-governmental, non-profit and non-religious organization legally re-registered by FDRE ACSO under Proclamation No. 1113/2019 with Registration No. 8042.</p>
+            <p className="text-xs opacity-80 mt-4 leading-relaxed">
+              Vital Vision Integrated Development Organization — an indigenous, non-governmental, not-for-profit, non-religious, and non-political organization officially registered with FDRE ACSO under Proclamation No. 1113/2019 with Registration No. 8042.
+            </p>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Explore</div>
@@ -154,43 +156,41 @@ function News() {
               <li><Link to="/governance" className="hover:text-gold">Governance</Link></li>
               <li><Link to="/board" className="hover:text-gold">Board & CEO</Link></li>
               <li><Link to="/news" className="hover:text-gold">News & Events</Link></li>
-              <li><Link to="/" hash="diaspora" className="hover:text-gold">Diaspora Window</Link></li>
-              <li><Link to="/" hash="contact" className="hover:text-gold">Contact</Link></li>
+              <li><Link to="/diaspora" className="hover:text-gold">Diaspora Window</Link></li>
+              <li><Link to="/contact" className="hover:text-gold">Contact</Link></li>
             </ul>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Contact Us</div>
             <ul className="space-y-2 text-sm opacity-90">
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> +251 937 594 444</li>
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> +251 911 340 619</li>
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> +251 911 065 810</li>
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> vitalvisionintegrated@gmail.com</li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> +251 937 594 444 (Mobile)</li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> +251 978 787 601 (Office)</li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> tadeat@vitalvisiondevelopment.org</li>
+              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> www.vitalvisiondevelopment.org</li>
             </ul>
           </div>
           <div>
             <div className="text-[11px] uppercase tracking-widest text-gold mb-3">Headquarters</div>
             <ul className="space-y-2 text-sm opacity-90">
-              <li className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 shrink-0" /> <span>Hiwot Corner Center, Nifas Silk Lafto — Wereda 11<br />Addis Ababa, Ethiopia</span></li>
-              <li className="opacity-80 text-xs mt-3">Executive Director<br /><span className="opacity-100">Mr. Tadesse Atlabachew Abegaz (PhD candidate) </span></li>
+              <li className="flex items-start gap-2">
+                <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
+                <span>Africa Building, 2nd Floor, Office No. 209, Jemmo Michael, Nifas Silk-Lafto Sub-City, Addis Ababa, Ethiopia · P.O. Box 8058</span>
+              </li>
+              <li className="opacity-80 text-xs mt-3">
+                Executive Director<br />
+                <span className="opacity-100 font-semibold">Tadesse Atlabachew Abegaz (PhD Candidate)</span>
+              </li>
             </ul>
           </div>
         </div>
         <div className="border-t border-white/10">
           <div className="container-editorial py-5 flex items-center justify-between flex-wrap gap-4 text-xs opacity-70">
-            <div>&copy; {new Date().getFullYear()} Vital Vision Integrated Development Organization. All rights reserved.</div>
+            <div>© {new Date().getFullYear()} Vital Vision Integrated Development Organization. All rights reserved.</div>
             <div className="flex gap-4">
-              <Link to="/" className="hover:text-gold">Privacy</Link>
-              <Link to="/" className="hover:text-gold">Terms</Link>
               <Link to="/governance" className="hover:text-gold">Governance</Link>
+              <Link to="/about" className="hover:text-gold">Commitments</Link>
+              <Link to="/contact" className="hover:text-gold">Contact</Link>
             </div>
-          </div>
-        </div>
-        <div className="border-t border-white/10">
-          <div className="container-editorial py-4 flex items-center justify-center gap-2 text-[11px] opacity-60">
-            <span>powered by</span>
-            <a href="https://afrodigital.dev/" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 opacity-90">
-              <img src={afroDigitalLogo} alt="Afro Digital" className="h-5 w-auto inline-block" />
-            </a>
           </div>
         </div>
       </footer>

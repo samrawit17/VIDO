@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -81,21 +82,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "VIDO is an indigenous Ethiopian NGO delivering an integrated development model that unifies water, health, education, livelihoods and human rights to address systemic poverty and vulnerability.",
+          "Vital Vision Integrated Development Organization (VIDO) — Indigenous Ethiopian NGO registered with ACSO (Reg. No. 8042, Proclamation No. 1113/2019). Driven by local wisdom, guided by evidence, dedicated to lasting community resilience.",
       },
       { name: "author", content: "VIDO" },
       { property: "og:title", content: "VIDO — Vital Vision Integrated Development Organization" },
       {
         property: "og:description",
         content:
-          "Integrated development across Ethiopia — WASH, health & nutrition, education, environment & livelihoods, women & youth empowerment, peace & good governance.",
+          "Driven by local wisdom, guided by evidence, dedicated to lasting community resilience. Delivering integrated WASH, Health & Nutrition, HIV/AIDS, Food Security, Education, Emergency Response, Women & Youth, and Peace & Governance across Ethiopia.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "VIDO — Vital Vision Integrated Development Organization" },
-      { name: "twitter:description", content: "Integrated development across Ethiopia — WASH, health, education, livelihoods, empowerment, peace & governance." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/882ec92c-9f69-428d-bf0a-fa0f08957c32/id-preview-b1e213ed--7ec4fc71-cdc6-4208-8982-d2625a2d8d47.lovable.app-1783589407465.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/882ec92c-9f69-428d-bf0a-fa0f08957c32/id-preview-b1e213ed--7ec4fc71-cdc6-4208-8982-d2625a2d8d47.lovable.app-1783589407465.png" },
+      { name: "twitter:description", content: "Driven by local wisdom, guided by evidence, dedicated to lasting community resilience across Ethiopia." },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
